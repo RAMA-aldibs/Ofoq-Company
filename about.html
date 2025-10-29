@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من نحن - أفق</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="image/logo.png" type="image/png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2 style="font-family: 'Cairo', sans-serif;">أفق</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">الرئيسية</a>
+                <a href="courses.html" class="nav-link">الدورات</a>
+                <a href="about.html" class="nav-link active">من نحن</a>
+                <a href="blog.html" class="nav-link">المدونة</a>
+                <a href="contact.html" class="nav-link">اتصل بنا</a>
+            </div>
+            <div class="nav-search">
+                <input type="text" placeholder="البحث في الدورات..." id="search-input">
+                <button type="button" id="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="nav-auth">
+                <!-- <div class="language-switcher">
+                    <button class="lang-btn" onclick="changeLanguage('ar')" data-lang="ar">العربية</button>
+                    <button class="lang-btn" onclick="changeLanguage('en')" data-lang="en">English</button>
+                </div> -->
+                <button class="btn-login">تسجيل الدخول</button>
+                <button class="btn-signup">إنشاء حساب</button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Header -->
+    <section class="about-header">
+        <div class="container">
+            <div class="about-header-content">
+                <h1>حول أفق</h1>
+                <p>تعلم بناء مهارات قابلة للتطبيق بسرعة وكفاءة في سوق العمل الرقمي</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="about-content-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>مهمتنا</h2>
+                    <p>أفق هي شركة تعليمية رائدة في مجال البرمجة مكرسة لتوسيع آفاقك التقنية. نقدم تدريباً شاملاً ومحاضرات تطويرية في المجالات التقنية المتطورة.</p>
+                    <p>مهمتنا هي تمكين الأفراد بالمهارات والمعرفة اللازمة للنجاح في العصر الرقمي. مع مدربين خبراء وتجارب تعليمية عملية، نساعدك في إحتراف أحدث التقنيات وبناء مهنة ناجحة في مجال التكنولوجيا.</p>
+                </div>
+                <div class="about-image">
+                    <div class="about-graphic"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>فريقنا الخبير</h2>
+                <p>تعرف على المحترفين وراء نجاح أفق</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-avatar"></div>
+                    <h3>راما الدبس</h3>
+                    <p>مدربة رئيسية لتطوير الويب</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar"></div>
+                    <h3>سارة حسن</h3>
+                    <p>خبيرة تطوير تطبيقات الهاتف</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar"></div>
+                    <h3>ماريا محمد</h3>
+                    <p>متخصصة التصميم الجرافيكي</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>أفق</h3>
+                    <p>ابدأ رحلتك في عالم البرمجة بثقة وطموح لا يحد </p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="courses.html">الدورات</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 أفق. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

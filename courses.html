@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدورات - أفق</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="image/logo.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2 style="font-family: 'Cairo', sans-serif;">أفق</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">الرئيسية</a>
+                <a href="courses.html" class="nav-link active">الدورات</a>
+                <a href="about.html" class="nav-link">من نحن</a>
+                <a href="blog.html" class="nav-link">المدونة</a>
+                <a href="contact.html" class="nav-link">اتصل بنا</a>
+            </div>
+            <div class="nav-search">
+                <input type="text" placeholder="البحث في الدورات..." id="search-input">
+                <button type="button" id="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="nav-auth">
+                <!-- <div class="language-switcher">
+                    <button class="lang-btn" onclick="changeLanguage('ar')" data-lang="ar">العربية</button>
+                    <button class="lang-btn" onclick="changeLanguage('en')" data-lang="en">English</button>
+                </div> -->
+                <button class="btn-login">تسجيل الدخول</button>
+                <button class="btn-signup">إنشاء حساب</button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Courses Header -->
+    <section class="courses-header">
+        <div class="container">
+            <div class="courses-header-content">
+                <h1>جميع الدورات</h1>
+                <p>أتقن أحدث التقنيات والمهارات في المجالات المطلوبة</p>
+                <div class="course-filters">
+                    <button class="filter-btn active" data-category="all">جميع الدورات</button>
+                    <button class="filter-btn" data-category="web-design">تصميم الويب</button>
+                    <button class="filter-btn" data-category="app-development">تطوير التطبيقات</button>
+                    <button class="filter-btn" data-category="graphic-design">التصميم الجرافيكي</button>
+                    <button class="filter-btn" data-category="video-editing">تحرير الفيديو</button>
+                    <button class="filter-btn" data-category="digital-marketing">التسويق الرقمي</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Courses -->
+    <section class="all-courses">
+        <div class="container">
+            <div class="courses-grid" id="courses-grid">
+                <!-- Web Design Courses -->
+                <div class="course-card" data-category="web-design">
+                    <div class="course-image">
+                        <div class="course-icon"><i class="fas fa-code"></i></div>
+                    </div>
+                    <div class="course-content">
+                        <h3>إحتراف تصميم الويب</h3>
+                        <p>أتقن HTML و CSS و JavaScript لإنشاء مواقع ويب حديثة ومتجاوبة</p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 12 أسبوع</span>
+                            <span><i class="fas fa-users"></i> 150+ طالب</span>
+                        </div>
+                        <div class="course-price">299$</div>
+                        <button class="btn-enroll" onclick="enrollCourse('إحتراف تصميم الويب')">سجل الآن</button>
+                    </div>
+                </div>
+
+                <div class="course-card" data-category="web-design">
+                    <div class="course-image">
+                        <div class="course-icon"><i class="fab fa-react"></i></div>
+                    </div>
+                    <div class="course-content">
+                        <h3>تطوير React.js</h3>
+                        <p>أنشئ تطبيقات ويب ديناميكية باستخدام React.js و JavaScript الحديث</p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 14 أسبوع</span>
+                            <span><i class="fas fa-users"></i> 180+ طالب</span>
+                        </div>
+                        <div class="course-price">349$</div>
+                        <button class="btn-enroll" onclick="enrollCourse('تطوير React.js')">سجل الآن</button>
+                    </div>
+                </div>
+
+                <!-- App Development Courses -->
+                <div class="course-card" data-category="app-development">
+                    <div class="course-image">
+                        <div class="course-icon"><i class="fas fa-mobile-alt"></i></div>
+                    </div>
+                    <div class="course-content">
+                        <h3>تطوير التطبيقات</h3>
+                        <p>أنشئ تطبيقات الهاتف المحمول باستخدام Flutter و React Native لنظامي iOS و Android</p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 16 أسبوع</span>
+                            <span><i class="fas fa-users"></i> 120+ طالب</span>
+                        </div>
+                        <div class="course-price">399$</div>
+                        <button class="btn-enroll" onclick="enrollCourse('تطوير التطبيقات')">سجل الآن</button>
+                    </div>
+                </div>
+
+                <!-- Graphic Design Courses -->
+                <div class="course-card" data-category="graphic-design">
+                    <div class="course-image">
+                        <div class="course-icon"><i class="fas fa-palette"></i></div>
+                    </div>
+                    <div class="course-content">
+                        <h3>التصميم الجرافيكي</h3>
+                        <p>أساسيات Adobe Suite لإنشاء التصاميم والرسوم البصرية المذهلة</p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 10 أسابيع</span>
+                            <span><i class="fas fa-users"></i> 200+ طالب</span>
+                        </div>
+                        <div class="course-price">249$</div>
+                        <button class="btn-enroll" onclick="enrollCourse('التصميم الجرافيكي')">سجل الآن</button>
+                    </div>
+                </div>
+
+                <!-- Video Editing Courses -->
+                <div class="course-card" data-category="video-editing">
+                    <div class="course-image">
+                        <div class="course-icon"><i class="fas fa-video"></i></div>
+                    </div>
+                    <div class="course-content">
+                        <h3>تحرير الفيديو</h3>
+                        <p>إحتراف Premiere Pro و After Effects للمحتوى الفيديو الاحترافي</p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 14 أسبوع</span>
+                            <span><i class="fas fa-users"></i> 180+ طالب</span>
+                        </div>
+                        <div class="course-price">349$</div>
+                        <button class="btn-enroll" onclick="enrollCourse('تحرير الفيديو')">سجل الآن</button>
+                    </div>
+                </div>
+
+                <!-- Digital Marketing Courses -->
+                <div class="course-card" data-category="digital-marketing">
+                    <div class="course-image">
+                        <div class="course-icon"><i class="fas fa-chart-line"></i></div>
+                    </div>
+                    <div class="course-content">
+                        <h3>التسويق الرقمي</h3>
+                        <p>SEO، وسائل التواصل الاجتماعي، وإعداد Shopify لنجاح التجارة الإلكترونية</p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 8 أسابيع</span>
+                            <span><i class="fas fa-users"></i> 250+ طالب</span>
+                        </div>
+                        <div class="course-price">199$</div>
+                        <button class="btn-enroll" onclick="enrollCourse('التسويق الرقمي')">سجل الآن</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>أفق</h3>
+                    <p>ابدأ رحلتك في عالم البرمجة بثقة وطموح لا يحد</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="courses.html">الدورات</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 أفق. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Enrollment Modal -->
+    <div class="modal" id="enrollment-modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>التسجيل في الدورة</h2>
+            <form id="enrollment-form">
+                <div class="form-group">
+                    <label for="course-name">الدورة:</label>
+                    <input type="text" id="course-name" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="student-name">الاسم الكامل:</label>
+                    <input type="text" id="student-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="student-email">البريد الإلكتروني:</label>
+                    <input type="email" id="student-email" required>
+                </div>
+                <button type="submit" class="btn-primary">إكمال التسجيل</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Course filtering functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const courseCards = document.querySelectorAll('.course-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const category = this.getAttribute('data-category');
+                    
+                    // Update active button
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Filter courses
+                    courseCards.forEach(card => {
+                        if (category === 'all' || card.getAttribute('data-category') === category) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المدونة - أفق</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="image/logo.png" type="image/png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2 style="font-family: 'Cairo', sans-serif;">أفق</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">الرئيسية</a>
+                <a href="courses.html" class="nav-link">الدورات</a>
+                <a href="about.html" class="nav-link">من نحن</a>
+                <a href="blog.html" class="nav-link active">المدونة</a>
+                <a href="contact.html" class="nav-link">اتصل بنا</a>
+            </div>
+            <div class="nav-search">
+                <input type="text" placeholder="البحث في الدورات..." id="search-input">
+                <button type="button" id="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="nav-auth">
+                <!-- <div class="language-switcher">
+                    <button class="lang-btn" onclick="changeLanguage('ar')" data-lang="ar">العربية</button>
+                    <button class="lang-btn" onclick="changeLanguage('en')" data-lang="en">English</button>
+                </div> -->
+                <button class="btn-login">تسجيل الدخول</button>
+                <button class="btn-signup">إنشاء حساب</button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Blog Header -->
+    <section class="blog-header">
+        <div class="container">
+            <div class="blog-header-content">
+                <h1>أحدث المقالات</h1>
+                <p>رؤى ونصائح من مدربينا الخبراء في المجالات المختلفة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Content -->
+    <section class="blog-content">
+        <div class="container">
+            <div class="blog-grid">
+                <article class="blog-post">
+                    <div class="post-image">
+                        <div class="post-icon"><i class="fas fa-code"></i></div>
+                    </div>
+                    <div class="post-content">
+                        <h2>مستقبل تطوير الويب</h2>
+                        <p class="post-meta">بقلم أحمد حسن | 15 مارس 2024</p>
+                        <p>اكتشف أحدث اتجاهات تطوير الويب وما سيأتي بعد ذلك في الصناعة...</p>
+                        <a href="#" class="read-more">اقرأ المزيد</a>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <div class="post-icon"><i class="fas fa-mobile-alt"></i></div>
+                    </div>
+                    <div class="post-content">
+                        <h2>أفضل ممارسات تطوير تطبيقات الهاتف</h2>
+                        <p class="post-meta">بقلم سارة سليمان | 10 مارس 2024</p>
+                        <p>تعلم أفضل الممارسات الأساسية لإنشاء تطبيقات الهاتف الناجحة...</p>
+                        <a href="#" class="read-more">اقرأ المزيد</a>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-image">
+                        <div class="post-icon"><i class="fas fa-palette"></i></div>
+                    </div>
+                    <div class="post-content">
+                        <h2>مبادئ التصميم للمواقع الحديثة</h2>
+                        <p class="post-meta">بقلم ماريا دياب | 5 مارس 2024</p>
+                        <p>اكتشف المبادئ الأساسية للتصميم التي تجعل المواقع جميلة ووظيفية...</p>
+                        <a href="#" class="read-more">اقرأ المزيد</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>أفق</h3>
+                    <p>ابدأ رحلتك في عالم البرمجة بثقة وطموح لا يحد</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="courses.html">الدورات</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 أفق. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
